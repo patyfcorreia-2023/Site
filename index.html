@@ -1,0 +1,271 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nossa História 💖</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    background: url("fundo.jpg") no-repeat center center fixed;
+    background-size: cover;
+    overflow-x: hidden;
+}
+
+/* CAMADA ROSA TRANSPARENTE */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(255,235,242,0.85);
+    z-index: -1;
+}
+
+/* CORAÇÕES */
+.coracao {
+    position: fixed;
+    top: -20px;
+    font-size: 20px;
+    animation: cair 7s linear infinite;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+@keyframes cair {
+    from { transform: translateY(0); }
+    to { transform: translateY(120vh); opacity: 0; }
+}
+
+/* TOPO */
+.topo {
+    background: linear-gradient(135deg, #f6b1c7, #f78fb3);
+    padding: 30px;
+    font-size: 30px;
+    font-weight: 700;
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.55);
+    backdrop-filter: blur(12px);
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+/* FOTO PRINCIPAL */
+.foto-principal {
+    width: 300px;
+    border-radius: 30px;
+    margin: 25px 0;
+    box-shadow: 0 0 30px rgba(247,143,179,0.8);
+}
+
+/* TEXTO PADRÃO (USADO EM TODOS) */
+.texto {
+    font-size: 18px;
+    color: #444;
+    line-height: 1.8;
+    margin: 25px 0;
+    white-space: pre-line;
+}
+
+/* BOTÕES */
+.botoes {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+button {
+    background: linear-gradient(135deg, #f6b1c7, #f78fb3);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 40px;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 8px 25px rgba(247,143,179,0.6);
+}
+
+button:hover {
+    transform: scale(1.15);
+    box-shadow: 0 12px 35px rgba(247,143,179,0.9);
+}
+
+/* MOMENTOS */
+.momento {
+    display: none;
+    margin-top: 30px;
+    animation: aparecer 0.8s ease;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.momento img {
+    width: 300px;
+    border-radius: 25px;
+    box-shadow: 0 0 25px rgba(247,143,179,0.8);
+    margin-bottom: 15px;
+}
+
+/* CONTADOR */
+.contador {
+    background: linear-gradient(135deg, #fbd4e0, #f6b1c7);
+    padding: 25px;
+    border-radius: 25px;
+    margin: 45px 0;
+    font-size: 20px;
+    font-weight: 600;
+    color: #7a2c48;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+
+<div class="topo">Essa é a nossa história 💕</div>
+
+<div class="container">
+
+<img src="foto-principal.jpg" class="foto-principal">
+
+<div class="texto">
+Meu amor, minha vida… amar você é a coisa mais bonita que já vivi. Eu amo te amar, amo te ter, amo tudo o que somos juntas. Você é meu lugar de paz e também meu desejo de ficar pra sempre. Meu corpo te chama, meu coração te chama, minha alma te reconhece. Te quero hoje, amanhã e em todos os dias que a vida permitir. Você é meu amor inteiro, meu querer constante, meu pra sempre escolhido.
+</div>
+
+<div class="botoes">
+<button onclick="mostrar('inicio')">💘 Como tudo começou</button>
+<button onclick="mostrar('encontros')">✨ Primeiros encontros</button>
+<button onclick="mostrar('primeira')">🔥 Nossa primeira vez</button>
+</div>
+
+<div id="inicio" class="momento">
+<img src="inicio.jpg">
+<div class="texto">
+Tudo começou no nosso match, 
+entre tantas pessoas foi tu,
+que desde o ínicio me despertou
+algo, tinha algo diferente, a
+conversa fluíu tão fácilmente,
+o tempo passou rápido e minha 
+vontade de ti só aumentava. 
+Vieram as primeiras mensagens, 
+o frio na barriga , a intimidade,
+o que era somente um match virou
+conversa diária. E devagarinho 
+foi nascendo algo bonito entre nós,
+um encontro de almas, tu não foi um 
+acaso, ja era pra ser minha mulher.
+</div>
+   
+    <button onclick="voltarInicio()">⬅ Voltar</button>
+<script>
+function voltarInicio() {
+    location.href = location.pathname;
+}
+</script>
+
+
+
+
+</div>
+
+<div id="encontros" class="momento">
+<img src="encontros.jpg">
+<div class="texto">
+O primeiro encontro veio com um frio na barriga que não dá pra esquecer,a ansiedade, expectativa, coração
+saindo pela boca, e então eu te vi, subindo aquela escada rolante rs, 
+naquele instante meus olhos estavam grudados em ti, sem acreditar que
+tinha chegado aquele momento tão esperado, o primeiro toque parecia que nossas mãos ja se conheciam, o primeiro beijo, nossas mãos passeando
+pelos nossos corpos dentro daquele cinema , uma conexão inexplicável ,
+como se a gente já tivesse nos  encontrado antes e estivessemos apenas nos reconhecendo novamente.
+</div>
+    
+    
+    <button onclick="voltarInicio()">⬅ Voltar</button>
+<script>
+function voltarInicio() {
+    location.href = location.pathname;
+}
+</script>
+</div>
+
+<div id="primeira" class="momento">
+<img src="primeira.jpg">
+<div class="texto">
+Não tem explicação do quanto eu amei te ter, te sentir, o amor, o carinho, coração acelerado. Amei te ter ali tão minha, se entrgando aos poucos e ao mesmo tempo inteira. Amei te saborear devagarinho, com fome , com desejo que crescia a cada toque, teu corpo chamando o meu, te ter assim foi algo que me arrepiou de dentro pra fora, eu pude ver que não é só desejo é conexão, meu corpo te quis antes de te tocar, e quando teve não quis mais soltar, tu me faz perder o controle e te querer mais e mais.  ❤️
+</div>
+    
+    
+    <button onclick="voltarInicio()">⬅ Voltar</button>
+<script>
+function voltarInicio() {
+    location.href = location.pathname;
+}
+</script>
+</div>
+
+<div class="contador">
+⏳ Estamos juntas há:<br>
+<span id="tempo"></span>
+</div>
+
+</div>
+    
+    <video id="videoAmor" controls autoplay muted playsinline preload="auto" style="width:100%; max-width:500px; border-radius:25px; box-shadow:0 0 25px rgba(247,143,179,0.8); margin:20px 0;">
+    <source src="video.mp4" type="video/mp4">
+    Seu navegador não suporta vídeo.
+</video>
+
+
+<script>
+function mostrar(id) {
+    document.querySelectorAll('.momento').forEach(el => el.style.display = 'none');
+    document.getElementById(id).style.display = 'block';
+}
+
+const inicio = new Date("2025-05-05T00:00:00");
+function atualizar() {
+    const agora = new Date();
+    const diff = agora - inicio;
+    const dias = Math.floor(diff / (1000*60*60*24));
+    const horas = Math.floor((diff / (1000*60*60)) % 24);
+    const minutos = Math.floor((diff / (1000*60)) % 60);
+    const segundos = Math.floor((diff / 1000) % 60);
+    document.getElementById("tempo").innerHTML =
+    `${dias} dias, ${horas} horas, ${minutos} minutos e ${segundos} segundos 💞`;
+}
+setInterval(atualizar, 1000);
+atualizar();
+
+/* CORAÇÕES */
+setInterval(() => {
+    const c = document.createElement("div");
+    c.className = "coracao";
+    c.innerHTML = "💗";
+    c.style.left = Math.random() * 100 + "vw";
+    c.style.fontSize = Math.random() * 18 + 16 + "px";
+    document.body.appendChild(c);
+    setTimeout(() => c.remove(), 7000);
+}, 500);
+</script>
+
+</body>
+</html>
